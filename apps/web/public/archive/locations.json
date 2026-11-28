@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-11-28T13:17:05.832699+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -228,6 +228,30 @@
           "paragraph_id": "p8"
         }
       ]
+    },
+    {
+      "candidate_id": "058a8b5e6f870ffac2ec5e74b06e420c5c7da8683d1fa68b1599c33812f8de80",
+      "source_url": "https://www.diariocolatino.com/pnc-reporta-tres-capturas-por-homicidio-de-agente-en-san-miguel/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-04-29",
+      "department": "San Miguel",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-11-28T13:16:29.584668+00:00",
+      "source_checked_at": "2026-11-28T13:16:29.584668+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "28e3f42acbbce9d8a52f136c7fcf53a412b4a616ca38915127ed0932d1bfbdde"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Miguel",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=13"
+      }
     },
     {
       "candidate_id": "05c1019e22b74134e9d909b53577f9316e51a45ecf40ef6e9deeb3ab5bec97f8",
@@ -1503,6 +1527,47 @@
       }
     },
     {
+      "candidate_id": "2b36e922b4a2eb1ec534209d182bd9aff45042838a8e7a19d86413b6a46f91b7",
+      "source_url": "https://www.diariocolatino.com/operatividad-fuerzas-especializadas-deja-23-pandilleros-capturados/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-04-26",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-11-28T13:16:26.140836+00:00",
+      "source_checked_at": "2026-11-28T13:16:26.140836+00:00",
+      "evidence": {
+        "content_sha256": "561b0043df0626462505845fc534edd519c980bca71d3b1f107205dc9220d176"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "Sonsonate",
+          "paragraph_id": "p12",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Sonsonate",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "Usulután",
+          "paragraph_id": "p12",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Usulután",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
+          }
+        }
+      ]
+    },
+    {
       "candidate_id": "2bdec0b3904f2cdde37aa7e2ad9f08a668cbc10e2f6c7f0a983b251a117a3011",
       "source_url": "https://www.diariocolatino.com/firman-contrato-para-readecuacion-de-granja-penitenciaria-de-izalco-parara-un-mil-privados-de-libertad/",
       "publisher": "Diario Co Latino",
@@ -1996,6 +2061,30 @@
       }
     },
     {
+      "candidate_id": "346393401fb8586a153383f5b5ae3576b9fe2ae8888ee406e2e1f044842112e6",
+      "source_url": "https://www.diariocolatino.com/pnc-captura-uno-mas-de-la-lista-de-los-100-mas-buscados/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-05-19",
+      "department": "San Miguel",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-11-28T13:17:05.827673+00:00",
+      "source_checked_at": "2026-11-28T13:17:05.827673+00:00",
+      "evidence": {
+        "paragraph_id": "p11",
+        "content_sha256": "7e6cac5035451e5918f9112f8cc0edb49183063e1c8e7b8173b05d2bc8c271d5"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Miguel",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=13"
+      }
+    },
+    {
       "candidate_id": "35a0ac710980fa7eab9aae72c6ee9c36a9055307f9fd799a2eaa0abda73a681f",
       "source_url": "https://www.diariocolatino.com/complejo-izalco-sera-nuevo-modelo-del-sistema-penitenciario-centroamerica-oscar-ortiz/",
       "publisher": "Diario Co Latino",
@@ -2133,6 +2222,47 @@
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
       }
+    },
+    {
+      "candidate_id": "39a3e627dcfde768b9ca4e50e53217c7800b847ac8eac13018dcddd4f20c49d6",
+      "source_url": "https://www.diariocolatino.com/fuerzas-especializadas-suman-68-detenciones-en-cuatro-semanas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-05-17",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-11-28T13:17:02.987461+00:00",
+      "source_checked_at": "2026-11-28T13:17:02.987461+00:00",
+      "evidence": {
+        "content_sha256": "f8d55f3fb860ef3ea5ae17c2449eb8848e9e199808b15f02f779322d4bec907c"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "San Miguel",
+          "paragraph_id": "p5",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "San Miguel",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=13"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "San Vicente",
+          "paragraph_id": "p4",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "San Vicente",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
+          }
+        }
+      ]
     },
     {
       "candidate_id": "3a2b5d8bac7006159dda2d663c26c604bb1f6b4a42711296da931acd67ad07b9",
