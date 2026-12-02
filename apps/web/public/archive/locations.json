@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-02T01:19:27.628772+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -725,6 +725,29 @@
       }
     },
     {
+      "candidate_id": "13e89620785a48c4c7816ba8101718a194b9e8a254598d7c0e134b598a378c98",
+      "source_url": "https://www.diariocolatino.com/comunidades-contribuiran-a-la-descontaminacion-del-rio-acelhuate/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-06-16",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-07T19:13:29.566954-06:00",
+      "source_checked_at": "2026-12-02T01:18:40.739340+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "5fe83f922d9b843a598c7642eee5fe9d8b636f5480499682140bae4b63d3ed4a"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Marcos",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+      }
+    },
+    {
       "candidate_id": "13f811cc7bda64219ab4318da7797016cfe1225c59f5ad6955f216b81cf0b02b",
       "source_url": "https://www.diariocolatino.com/la-organizacion-feminista-las-dignas-convocaron-al-tercer-certamen-periodistico-de-relato-testimonial-para-mujeres-denominado-sobre-mi-cuerpo-y-mi-vida-de/",
       "publisher": "Diario Co Latino",
@@ -1087,6 +1110,29 @@
         "model_paragraph_id": "p1",
         "explicit_paragraph_id": "p3",
         "rule_version": 1
+      }
+    },
+    {
+      "candidate_id": "20ed5a9f12e16e74fa90d8841d18b853c085b5d63411ec1f5b95947495a582cf",
+      "source_url": "https://www.diariocolatino.com/alges-demanda-investigacion-en-caso-de-asesinato-de-su-presidente/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-06-15",
+      "department": "San Vicente",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-07T19:12:31.475922-06:00",
+      "source_checked_at": "2026-12-02T01:18:37.519025+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "f307ca21b1b0aa3d7429b31d20a076f3f0cbe3921c4772653b45f37cdf4ff91a"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tecoluca",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
       }
     },
     {
@@ -6453,6 +6499,52 @@
       }
     },
     {
+      "candidate_id": "ae4e24975f87825695d35553a8072b0a7291958d94fa3fa636a5b87cd9696d24",
+      "source_url": "https://www.diariocolatino.com/condenan-a-36-anos-de-carcel-a-pandillero-por-atentar-contra-agentes-pnc/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-07-01",
+      "department": "La Paz",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-10T07:13:57.086572-06:00",
+      "source_checked_at": "2026-12-02T01:19:04.701454+00:00",
+      "evidence": {
+        "paragraph_id": "p3",
+        "content_sha256": "fb6445932ba2c40aa693b1e0624d04861178072b3cde9ba0203e5b3dd7652fb1"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Juan Nonualco",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
+      }
+    },
+    {
+      "candidate_id": "af93e0408de4df0477ec4b961631e2ecba348b8a873ea768cebfd40c18be30b6",
+      "source_url": "https://www.diariocolatino.com/detencion-provisional-contra-implicado-en-atentado-a-policias/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-07-06",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-10T19:24:20.402948-06:00",
+      "source_checked_at": "2026-12-02T01:19:12.280749+00:00",
+      "evidence": {
+        "paragraph_id": "p4",
+        "content_sha256": "5216429f79c6553028dca4fa7fcb5613095045ece1d107e995ef46ba6ef7ae07"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Salvador",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "afea85e16a7e323164875cee35208ace61924e553628bcafad70b75409c8fb11",
       "source_url": "https://www.diariocolatino.com/no-podemos-decir-la-mineria-nos-hariamos-dano-mismos-fmln/",
       "publisher": "Diario Co Latino",
@@ -7434,6 +7526,29 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+      }
+    },
+    {
+      "candidate_id": "cadd18bb43e5b72d1afc90cae20d5b575d2cb8b1e2f2cc5583a46f22045e2967",
+      "source_url": "https://www.diariocolatino.com/sala-admite-demanda-de-amparo-y-detiene-desalojo/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-06-24",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-09T07:13:53.826926-06:00",
+      "source_checked_at": "2026-12-02T01:18:54.854096+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "f783e26a2c87aef2a91e78af71b119710a5d2de47caf70e239e89f7510b9fd9a"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Martín",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
       }
     },
     {
