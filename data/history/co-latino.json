@@ -3034,21 +3034,749 @@
     },
     "2026-11": {
       "start_date": "2026-11-01",
-      "end_date": "2026-11-12",
+      "end_date": "2026-11-30",
       "status": "enumerated",
-      "last_attempt_at": "2026-11-12T20:24:39.735366+00:00",
+      "last_attempt_at": "2026-12-08T02:32:39.989692+00:00",
       "screen_version": 3,
-      "next_page": 3,
-      "pages_fetched": 2,
-      "posts_scanned": 131,
+      "next_page": 5,
+      "pages_fetched": 4,
+      "posts_scanned": 347,
       "invalid_posts": 0,
-      "source_total_posts": 131,
-      "source_total_pages": 2,
+      "source_total_posts": 347,
+      "source_total_pages": 4,
       "error": null,
-      "completed_at": "2026-11-12T20:24:39.735366+00:00"
+      "completed_at": "2026-12-08T02:32:39.989692+00:00"
+    },
+    "2026-12": {
+      "start_date": "2026-12-01",
+      "end_date": "2026-12-07",
+      "status": "enumerated",
+      "last_attempt_at": "2026-12-08T02:32:39.989692+00:00",
+      "screen_version": 3,
+      "next_page": 2,
+      "pages_fetched": 1,
+      "posts_scanned": 85,
+      "invalid_posts": 0,
+      "source_total_posts": 85,
+      "source_total_pages": 1,
+      "error": null,
+      "completed_at": "2026-12-08T02:32:39.989692+00:00"
     }
   },
   "records": [
+    {
+      "id": "cfcbe2273cf5686ccb08c635fcee16ddce96566380afc7dc70a243f5fc966617",
+      "title": "OIT pide investigar despidos antisindicales y muertes de sindicalistas en El Salvador",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/oit-pide-investigar-desidos-antisindicales-y-muerte-sindicalistas/",
+      "published_date": "2026-12-07",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "defensores_y_sociedad_civil",
+        "derechos_sociales_y_ambientales"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "el salvador"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 423012,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "6b6a83a525251121db1804cd4364a78aae42cfc25445f6fbc216751f6e806c69",
+      "title": "17 mil presos inocentes, ¿daño colateral?",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/17-mil-presos-inocentes-dano-colateral-2/",
+      "published_date": "2026-12-07",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 423069,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "48dd6b1e3d8e7a985c599f96f4b849d115ad3cd449d42a6a0aebc560790bf598",
+      "title": "17 mil presos inocentes, ¿daño colateral?",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/17-mil-presos-inocentes-dano-colateral/",
+      "published_date": "2026-12-07",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 423067,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "8b1d688cf7156014a7cebba2f78e867af4c74643f59b9645db919ae10152dabe",
+      "title": "Evolución histórica de los Derechos Humanos en El Salvador, desde la diplomacia pionera al paradigma de la seguridad y el régimen de excepción",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/evolucion-historica-de-los-derechos-humanos-en-el-salvador-desde-la-diplomacia-pionera-al-paradigma-de-la-seguridad-y-el-regimen-de-excepcion/",
+      "published_date": "2026-12-06",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso",
+        "derechos_humanos"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "el salvador"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 423004,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "9d0e9bd8a4f4b48e605db3ac5c774de18aeb8213ee88821288079aab1e71a092",
+      "title": "COFAPPES llama a defender los derechos humanos y exigir su cumplimiento",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/cofappes-llama-a-defender-los-derechos-humanos-y-exigir-su-cumplimiento/",
+      "published_date": "2026-12-05",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "derechos_humanos"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422981,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "f6b9cbe76c90dadd5ef9a5de8deacdcdc9ad9df338e5f37ad87730a11ab56e58",
+      "title": "Periodistas cuestionan reconocimiento oficial de miles de capturas",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/periodistas-cuestionan-reconocimiento-oficial-de-miles-de-capturas/",
+      "published_date": "2026-12-03",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso",
+        "libertad_de_expresion"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422877,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "eb879980284926edf5c4094c781cc7ee915d2ac726c19b8c6276130454ca2877",
+      "title": "MOVIR recibe Premio de Derechos Humanos 2026 otorgado por asociación española",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/movir-recibe-premio-de-derechos-humanos-2026-otorgado-por-asociacion-espanola/",
+      "published_date": "2026-12-03",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "defensores_y_sociedad_civil",
+        "derechos_humanos"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "movir"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422868,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "aea29b388a775a9760e8f40495c2bf021d4cd7ef52bb3ac333e1c9786cc50caf",
+      "title": "PRO-VIDA desarrolla acciones para fortalecer los derechos de las mujeres",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/pro-vida-desarrolla-acciones-para-fortalecer-los-derechos-de-las-mujeres/",
+      "published_date": "2026-12-03",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "derechos_humanos"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422861,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "d3a5d96c9a00a23a02b589a634716b2191ab06f6e624fc1aae64ce46962aaca0",
+      "title": "CDHES alerta sobre fallecimientos de personas detenidas sin condena",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/cdhes-alerta-sobre-fallecimientos-de-personas-detenidas-sin-condena/",
+      "published_date": "2026-12-02",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422833,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "df113d3faaf0479a91af4432e1a4b5e8184ee34ab1148d97e59a53b45dfe3823",
+      "title": "UNIDEHC presenta a CAPRES 82 casos de capturas erróneas en el régimen",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/unidehc-presenta-capres-82-casos-capturas-erroneas-regimen/",
+      "published_date": "2026-12-01",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422763,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "3c8135d559e04180bde55e180ad6fdf558d3c1c92955b402b6cb0172388a0ef3",
+      "title": "“Yo no voté a favor de la minería; mi partido votó”: diputado Reynaldo Cardoza",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/yo-no-vote-a-favor-de-la-mineria-mi-partido-voto-diputado-reynaldo-cardoza/",
+      "published_date": "2026-12-01",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "derechos_sociales_y_ambientales"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422779,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "8bc9f424f43f242a29d3a35e25e68f88771879bd4f0f63e9404d9fb0b22fae08",
+      "title": "La casa común se debe defender de la minería extractivista: obispos centroamericanos",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/la-casa-comun-se-debe-defender-de-la-mineria-extractivista-obispos-centroamericanos/",
+      "published_date": "2026-11-30",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "derechos_sociales_y_ambientales"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422724,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "3ec20ffa01434acd41e9242767b0acd89633305948064c81284919d6c435c5a3",
+      "title": "Madres por la Libertad condena violencia ejercida a mujeres bajo régimen de excepción",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/madres-por-la-libertad-condena-violencia-ejercida-a-mujeres-bajo-regimen-de-excepcion/",
+      "published_date": "2026-11-30",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422730,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "0a5414b8d358ed4cbcf222c2217cbc147c80abd2a273e2e873be5cac82ff7777",
+      "title": "Comunidad de Santa Marta exige justicia por el asesinato de Jessica Solís",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/comunidad-de-santa-marta-exige-justicia-por-el-asesinato-de-jessica-solis/",
+      "published_date": "2026-11-30",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "violencia_y_desapariciones"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422712,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "41eb507d1608c607658699f53f94eb1b7c1c49676c000363987177603652409e",
+      "title": "Kilmar Ábrego, símbolo de la lucha por el debido proceso frente al autoritarismo",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/kilmar-abrego-simbolo-lucha-debido-proceso-frente-autoritarismo/",
+      "published_date": "2026-11-28",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422659,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "36defcee0c40dbd3b7cc2ab5de0a3f1fff31032c70d9e5456be293f8cc4dee10",
+      "title": "Organizaciones realizan vigilia en solidaridad con veteranos detenidos desde hace 2 años",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/organizaciones-realizan-vigilia-en-solidaridad-con-veteranos-detenidos-desde-hace-2-anos/",
+      "published_date": "2026-11-28",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422655,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "9a87a157c6baa982927c80c651c9ac03ecda255ffc637bfafe70884f24edc342",
+      "title": "Salvadoreños vivirán otra Navidad bajo el régimen de excepción",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/salvadorenos-viviran-otra-navidad-bajo-el-regimen-de-excepcion/",
+      "published_date": "2026-11-25",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "salvadorenos"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422527,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "4150f0fb62a709e69171f2b6cb02babfc5ba39925bb73e04114f654b9d80b235",
+      "title": "Organizaciones denuncian persistencia de despidos y alertan contra ajustes del FMI",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/organizaciones-denuncia-persistencia-despidos-alertan-ajustes-fmi/",
+      "published_date": "2026-11-25",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "derechos_sociales_y_ambientales"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422513,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "e215c995e9919e507922d841787a4ba7e13290e69ebb30ca000e245510fbf4d2",
+      "title": "Asamblea prórroga el régimen de excepción una vez más",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/asamblea-prorroga-regimen-excepcion-una-vez-mas/",
+      "published_date": "2026-11-24",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422492,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "ae2163cb4a2694e2de9000b9b2c9ad19ec1860d48e0e2e2922644fef26a4f1a7",
+      "title": "MOVIR exige conocer cuántos privados de libertad trabajan sin recibir condena",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/movir-exige-conocer-cuantos-privados-libertad-trabajan-sin-recibir-condena/",
+      "published_date": "2026-11-23",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "defensores_y_sociedad_civil"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "movir"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422440,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "b015e9fe0432ee31437428d11b87cec4c185eb8ad6399bd05a00fd2a4b3259ad",
+      "title": "Condenan a prisión a 129 integrantes de la MS-13",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/condenan-prision-129-integrantes-ms-13/",
+      "published_date": "2026-11-22",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "condiciones_de_reclusion"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422443,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "92be04ba09f89269d332de14af4afb5b6957dbc3609ea8f86f7e9c2c642034f5",
+      "title": "Mesa por la Justicia Laboral pide a la OIT abrir diálogo ante denuncias de violaciones",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/mesa-por-la-justicia-laboral-pide-a-la-oit-abrir-dialogo-ante-denuncias-de-violaciones/",
+      "published_date": "2026-11-21",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "violencia_sexual_y_discriminacion"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422375,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "9f910b196bf4bfdc966833935080c64d4f77f91010679c2170a810ad4d804461",
+      "title": "CDHES cuestiona declaraciones de ministro Villatoro contra defensores de DDHH",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/cdhes-cuestiona-declaraciones-de-ministro-villatoro-contra-defensores-de-ddhh/",
+      "published_date": "2026-11-20",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "defensores_y_sociedad_civil",
+        "derechos_humanos"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422312,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "8b67648cd4a84907325046b226d290fd4c772b3a6886ebcd03c58f4a04beb89b",
+      "title": "Presentan libro que pone rostro a las familias de desaparecidos",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/presentan-libro-que-pone-rostro-a-las-familias-de-desaparecidos/",
+      "published_date": "2026-11-20",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "violencia_y_desapariciones"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422283,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "a8a96de3b4ec658485c3dc5cb70e2c3a845f3e425a84bced577ec5655417b8d0",
+      "title": "Periodista cuestionan endeudamiento de casi $1,000 millones",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/periodista-cuestionan-endeudamiento-de-casi-1000-millones/",
+      "published_date": "2026-11-19",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "libertad_de_expresion"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422273,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "5a022050031da9b50ea583f00246aa115c88cd7569ab89699e7fc001191ce57b",
+      "title": "Ministro de Justicia de Haití visita el CECOT",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/ministro-de-justicia-de-haiti-visita-el-cecot/",
+      "published_date": "2026-11-19",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "condiciones_de_reclusion"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "cecot",
+        "haiti"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422267,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "0202f0c4e83b2977f006638bb109dccdad6c1591816bdecfcc72a38076ae778b",
+      "title": "Sindicalistas denuncian suspensión de reunión con representante de la OIT",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/sindicalistas-denuncian-suspension-de-reunion-con-representante-de-la-oit/",
+      "published_date": "2026-11-19",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "defensores_y_sociedad_civil"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422252,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "88f8463c51312aaaee5f0a866fb4a82c114a827124e9d55cb03b6085b53b7e93",
+      "title": "Cátedra desnuda el costo humano y democrático del régimen de excepción en El Salvador",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/catedra-desnuda-el-costo-humano-y-democratico-del-regimen-de-excepcion-en-el-salvador/",
+      "published_date": "2026-11-16",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "detencion_y_debido_proceso"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "el salvador"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422094,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "e605df4750bc7419a96c070f6b807f2b4f6ccfb7bed8806e001d1da1929b3aa1",
+      "title": "Comunidad de Llano Grande 2 alerta sobre posible contaminación de su fuente de agua",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/comunidad-de-llano-grande-2-alerta-sobre-posible-contaminacion-de-su-fuente-de-agua/",
+      "published_date": "2026-11-14",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "derechos_sociales_y_ambientales"
+      ],
+      "scope_hint": "undetermined",
+      "scope_terms": [],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 422070,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
+    {
+      "id": "f295e9aa87c71e870d804101cbeeadf1d4a20ef849c4dac3df48bfdad44079ec",
+      "title": "UNIDEHC rechaza la condena al defensor de derechos humanos Fidel Zavala",
+      "title_truncated": false,
+      "publisher": "Diario Co Latino",
+      "source_id": "co-latino",
+      "source_url": "https://www.diariocolatino.com/unidehc-rechaza-la-condena-al-defensor-de-derechos-humanos-fidel-zavala/",
+      "published_date": "2026-11-13",
+      "review_status": "not_reviewed",
+      "jurisdiction_status": "not_reviewed",
+      "record_type": "news_reference",
+      "topics": [
+        "defensores_y_sociedad_civil",
+        "derechos_humanos"
+      ],
+      "scope_hint": "el_salvador",
+      "scope_terms": [
+        "fidel zavala"
+      ],
+      "discovery": {
+        "method": "wordpress_rest_title_screen",
+        "endpoint": "https://www.diariocolatino.com/wp-json/wp/v2/posts",
+        "source_post_id": 421986,
+        "retrieved_at": "2026-12-08T02:32:39.989692+00:00"
+      }
+    },
     {
       "id": "afd8a685ea00009c6c4b724699464b09138a8b48d58073f74658e6c86be04257",
       "title": "Periodistas cuestionan uso del régimen de excepción y advierten persecución política en caso de Zavala",
