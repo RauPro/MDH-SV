@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-09T01:18:35.671785+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -3191,6 +3191,29 @@
       ]
     },
     {
+      "candidate_id": "59bdb34ee940d4d6b13031f9a38462a97c5e8883b9f06c769e8ceb6a3a59834e",
+      "source_url": "https://www.diariocolatino.com/pddh-condena-asesinato-de-periodista-comunitario/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-03-22",
+      "department": "Ahuachapán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-03T19:20:33.875273-06:00",
+      "source_checked_at": "2026-12-09T01:18:33.655086+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "76fcd82502e43cb992ed399268d8d837073db59b1f20a15849d434e2e88d6136"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tacuba",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "5baa3ecdf630b77bd1c4059c2111e22d6a59fa5364d1076ab6326a62314e414e",
       "source_url": "https://gatoencerrado.news/2018/06/06/donde-estan-gritan-las-madres-de-los-desaparecidos-en-la-guerra/",
       "publisher": "GatoEncerrado",
@@ -4239,6 +4262,29 @@
       }
     },
     {
+      "candidate_id": "737c0062fe05e24fbdb8ebe99bf5be788fdf7c81274b7a413bf32747df8013bb",
+      "source_url": "https://www.diariocolatino.com/iglesia-catolica-denuncia-mas-casos-de-abuso-sexual/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-02-28",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-02T07:16:43.304136-06:00",
+      "source_checked_at": "2026-12-09T01:18:21.960241+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "44ed325b424905c1dfc32383e2135a652dec61f8b19424afe0e35d63fe548194"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Panchimalco",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+      }
+    },
+    {
       "candidate_id": "739b47eea8d13b00469052db7c24acfd3661dddf3e108e3562114cd4e8d14fa0",
       "source_url": "https://www.revistafactum.com/onu-impunidad-pnc/",
       "publisher": "Revista Factum",
@@ -4967,47 +5013,6 @@
       }
     },
     {
-      "candidate_id": "862f3a60176f5bde47800a07bad63e4c870811af40cfb789e4c702ea239b5d3f",
-      "source_url": "https://www.diariocolatino.com/reduce-homicidios-en-sectores-priorizados-en-plan-el-salvador-seguro/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-05-03",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_administrative_mentions",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T21:22:09.674672+00:00",
-      "source_checked_at": "2026-10-13T21:22:09.674672+00:00",
-      "evidence": {
-        "content_sha256": "afe0528ca7314acec078401a058d4d739290a06611a7c1316acc342095d4965d"
-      },
-      "mentions": [
-        {
-          "method": "source_municipality_reference",
-          "department": "Ahuachapán",
-          "paragraph_id": "p14",
-          "resolution": {
-            "type": "municipality_to_department",
-            "municipality": "Tacuba",
-            "municipality_kind": "district",
-            "reference_version": "sv-decree-762-2023-v1",
-            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
-          }
-        },
-        {
-          "method": "source_municipality_reference",
-          "department": "La Libertad",
-          "paragraph_id": "p13",
-          "resolution": {
-            "type": "municipality_to_department",
-            "municipality": "Quezaltepeque",
-            "municipality_kind": "district",
-            "reference_version": "sv-decree-762-2023-v1",
-            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-          }
-        }
-      ]
-    },
-    {
       "candidate_id": "86b3f90206e98e2710e56b09ae41200486cfc353b403beffeb43c3075ace60f7",
       "source_url": "https://www.revistafactum.com/factum-una-esquina-nueva-para-el-periodismo-en-el-salvador/",
       "publisher": "Revista Factum",
@@ -5095,6 +5100,29 @@
       }
     },
     {
+      "candidate_id": "8886e7f99ddecf5d45f6cb7ded7b6a772539120e31c91ae50b77e6d2b2961388",
+      "source_url": "https://www.diariocolatino.com/empleado-de-comuna-de-apopa-detenido-por-homicidio/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-02-26",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-02T07:16:17.566443-06:00",
+      "source_checked_at": "2026-12-09T01:18:21.534195+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "1a07fb7be654a16c795c8db6d4ef538d5d045e33853b55c3ac30a99007d4a914"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Apopa",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "8920ef3d0efd1c374672a8645d56a33c3ddf1a43f89b040d6f15b0f694370642",
       "source_url": "https://www.diariocolatino.com/asesinan-a-magistrado-de-camara-segundo-de-lo-penal-junto-a-la-esposa/",
       "publisher": "Diario Co Latino",
@@ -5115,6 +5143,29 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
+      }
+    },
+    {
+      "candidate_id": "894e2f10a10d81bb2cc14b4c108562ebf097d3226a7fb7f6e0d872886f9ddb35",
+      "source_url": "https://www.diariocolatino.com/iglesia-catolica-admite-mas-casos-de-abuso-sexual-a-menores/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-02-29",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-02T07:17:35.921237-06:00",
+      "source_checked_at": "2026-12-09T01:18:22.326899+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "44cefb7ae53b90fe6ad9beae93232fd20c1b4ec95c77d3af9f5d1dfc7665c17c"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Panchimalco",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
       }
     },
     {
@@ -7961,23 +8012,6 @@
       }
     },
     {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
-      }
-    },
-    {
       "candidate_id": "e149fae0ca01cccdef6b3cda317b97e8ecb1c6ecacbb7fa6ff95c8daf7469f20",
       "source_url": "https://www.diariocolatino.com/fgr-presento-requerimiento-contra-cuatro-detenidos-en-ataque-a-agentes-ppi/",
       "publisher": "Diario Co Latino",
@@ -8670,6 +8704,29 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
+      "candidate_id": "f94985017cc1087f4f347fac1ec2bfff3807950fc5e3340c5db3cb5176e65cdb",
+      "source_url": "https://www.diariocolatino.com/desconocidos-asesinan-a-agente-del-batallon-presidencial/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-02-16",
+      "department": "La Libertad",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-01T07:15:51.431118-06:00",
+      "source_checked_at": "2026-12-09T01:18:12.208583+00:00",
+      "evidence": {
+        "paragraph_id": "p4",
+        "content_sha256": "148607304d6b50f7d5dda21f3e0a020b1d47108070a1867be3410dd18581fce6"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santa Tecla",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
       }
     },
     {
