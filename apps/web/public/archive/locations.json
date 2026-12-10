@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-10T01:18:24.287806+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -826,6 +826,30 @@
       "evidence": {
         "paragraph_id": "p11",
         "content_sha256": "06734187a2a69c9871e24d52160c2c251ee70d87c30063a5f955fd356b42a1a9"
+      }
+    },
+    {
+      "candidate_id": "17ef8fe501e925e24dbe7a7d32ae08415e16906f484eb47305befefacb492bd1",
+      "source_url": "https://www.diariocolatino.com/continua-reduccion-de-homicidios-en-el-2016-howard-cotto/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-09-17",
+      "department": "Chalatenango",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-10T01:18:18.269832+00:00",
+      "source_checked_at": "2026-12-10T01:18:18.269832+00:00",
+      "evidence": {
+        "paragraph_id": "p9",
+        "content_sha256": "497514acb423e0c63a2016b3a67dfc8cd07996b1abc9cdc90ad28e97af3b2ac6"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "La Palma",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
       }
     },
     {
@@ -2891,6 +2915,30 @@
       "evidence": {
         "paragraph_id": "p10",
         "content_sha256": "eaca48d15c6cea497c6328b09482c0075a985e5c0ee02577419d9ee2024d263c"
+      }
+    },
+    {
+      "candidate_id": "5336a020c8462c6d8edc6cfdcd058464ca42d395b91aed816cd9026774e0ec7b",
+      "source_url": "https://www.diariocolatino.com/capturan-a-314-miembros-de-pandillas-en-usulutan/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-09-01",
+      "department": "Usulután",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-10T01:18:04.781383+00:00",
+      "source_checked_at": "2026-12-10T01:18:04.781383+00:00",
+      "evidence": {
+        "paragraph_id": "p9",
+        "content_sha256": "6f8a4fc29d66102d8316a74a074f46a0d4641f9643d6b5dd633f71acaee1d9db"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santiago de María",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
       }
     },
     {
@@ -7958,23 +8006,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
