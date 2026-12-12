@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-12T01:17:28.778494+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -1503,6 +1503,47 @@
       }
     },
     {
+      "candidate_id": "2b36e922b4a2eb1ec534209d182bd9aff45042838a8e7a19d86413b6a46f91b7",
+      "source_url": "https://www.diariocolatino.com/operatividad-fuerzas-especializadas-deja-23-pandilleros-capturados/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-04-26",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-12T01:17:27.728154+00:00",
+      "source_checked_at": "2026-12-12T01:17:27.728154+00:00",
+      "evidence": {
+        "content_sha256": "561b0043df0626462505845fc534edd519c980bca71d3b1f107205dc9220d176"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "Sonsonate",
+          "paragraph_id": "p12",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Sonsonate",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "Usulután",
+          "paragraph_id": "p12",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Usulután",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
+          }
+        }
+      ]
+    },
+    {
       "candidate_id": "2bdec0b3904f2cdde37aa7e2ad9f08a668cbc10e2f6c7f0a983b251a117a3011",
       "source_url": "https://www.diariocolatino.com/firman-contrato-para-readecuacion-de-granja-penitenciaria-de-izalco-parara-un-mil-privados-de-libertad/",
       "publisher": "Diario Co Latino",
@@ -1866,6 +1907,29 @@
       "evidence": {
         "paragraph_id": "p2",
         "content_sha256": "db1fa094540429f220b0b354923cc856ac8f842b9854809201126644320f5f98"
+      }
+    },
+    {
+      "candidate_id": "311fc12a49b1bf8b9000949561377b854798df6cbb6f22e6ab01b9e5d2deb5b9",
+      "source_url": "https://www.diariocolatino.com/seis-pandilleros-fallecidos-y-dos-agentes-asesinados-en-enfrentamiento/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-04-13",
+      "department": "Cuscatlán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-05T19:18:38.872954-06:00",
+      "source_checked_at": "2026-12-12T01:17:17.154410+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "38c427977478ae1b441862f3ab38291bd64e7201c8bd8f9111d50db868d02d59"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santa Cruz Michapa",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=9"
       }
     },
     {
@@ -3189,6 +3253,29 @@
           }
         }
       ]
+    },
+    {
+      "candidate_id": "59bdb34ee940d4d6b13031f9a38462a97c5e8883b9f06c769e8ceb6a3a59834e",
+      "source_url": "https://www.diariocolatino.com/pddh-condena-asesinato-de-periodista-comunitario/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-03-22",
+      "department": "Ahuachapán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-03T19:20:33.875273-06:00",
+      "source_checked_at": "2026-12-12T01:16:59.004228+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "76fcd82502e43cb992ed399268d8d837073db59b1f20a15849d434e2e88d6136"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tacuba",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
     },
     {
       "candidate_id": "5baa3ecdf630b77bd1c4059c2111e22d6a59fa5364d1076ab6326a62314e414e",
@@ -7572,6 +7659,29 @@
       }
     },
     {
+      "candidate_id": "d27d5fefd99e2da8bbf87c6e17ad5f140e483a3be9d3d60c8433e550aaeab886",
+      "source_url": "https://www.diariocolatino.com/recordando-a-americo-mauro-araujo-en-ocasion-del-4o-aniversario-de-su-desaparicion-fisica/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-04-07",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-05T07:15:09.243566-06:00",
+      "source_checked_at": "2026-12-12T01:17:11.827649+00:00",
+      "evidence": {
+        "paragraph_id": "p7",
+        "content_sha256": "46e817bf372ae872a5fcb52fb99fc23d18802a20232af4827d49538a09d71118"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Salvador",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "d2afdb61cb8928932353dbd9d58642492c107ec81ae63bf34aff635a68bcd708",
       "source_url": "https://www.diariocolatino.com/agente-pnc-es-asesinado-en-cabanas-por-otro-supuesto-agente/",
       "publisher": "Diario Co Latino",
@@ -7958,23 +8068,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
