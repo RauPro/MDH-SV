@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-14T01:17:41.228368+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -392,6 +392,29 @@
       "evidence": {
         "paragraph_id": "p7",
         "content_sha256": "b80cd0e85856a766984a70c741e93e42eede82cb7da48f24d29f72a43c6e66cd"
+      }
+    },
+    {
+      "candidate_id": "09ccd8895f1d90bd287ef42caf518667dbc3ccced58abbb3144b695014a7b3dc",
+      "source_url": "https://www.diariocolatino.com/el-rio-que-murio-por-la-mineria/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-08-19",
+      "department": "La Unión",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-15T07:12:46.434792-06:00",
+      "source_checked_at": "2026-12-14T01:17:20.535588+00:00",
+      "evidence": {
+        "paragraph_id": "p3",
+        "content_sha256": "c502b450b5b16bb74c357a9d6d234e27048acf0329fc0e33f776b0c0d5cff28b"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santa Rosa de Lima",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
       }
     },
     {
@@ -6521,6 +6544,29 @@
       }
     },
     {
+      "candidate_id": "b2464ef92cabcf9f6c9aedea5b18490d0f5995d0294cea2d08243511307a43fc",
+      "source_url": "https://www.diariocolatino.com/arcatao-prepara-consulta-popular-contra-la-mineria-metalica/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-09-22",
+      "department": "Chalatenango",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-18T07:14:53.931820-06:00",
+      "source_checked_at": "2026-12-14T01:17:37.500392+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "11abc83bd88949d0faefabd020fbb0bc6b7f4a23c4fa65f226607d12a0be8cfe"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Arcatao",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=8"
+      }
+    },
+    {
       "candidate_id": "b3cb8ef9ac632231d5da4733dde3d5930fc590d103687a588c4c2d472159bda1",
       "source_url": "https://www.diariocolatino.com/afectados-por-contaminacion-de-baterias-record-piden-interpelacion-del-fiscal-melendez/",
       "publisher": "Diario Co Latino",
@@ -7502,6 +7548,30 @@
       ]
     },
     {
+      "candidate_id": "d14674dcfed1790743fa6d4fda638c035f5c9bdead48c9a206a655cc0da166f4",
+      "source_url": "https://www.diariocolatino.com/juzgado-condena-a-pandilleros-por-homicidio-de-14-victimas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-08-22",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-14T01:17:21.856880+00:00",
+      "source_checked_at": "2026-12-14T01:17:21.856880+00:00",
+      "evidence": {
+        "paragraph_id": "p4",
+        "content_sha256": "ba531826d6fe69d0e3221ee86d0ca6c810db761e5c9cb84be19ca68165aa3f12"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Martín",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "d18b61a74d084d347d69a711c2df9747d43bb121c2d3badb7f1aa686dfcf7601",
       "source_url": "https://www.diariocolatino.com/apes-condena-ataque-contra-periodista-radial-en-oriente-salvadoreno/",
       "publisher": "Diario Co Latino",
@@ -7958,23 +8028,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
