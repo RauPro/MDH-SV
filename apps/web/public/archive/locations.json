@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-21T13:15:33.852292+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -1020,6 +1020,47 @@
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
       }
+    },
+    {
+      "candidate_id": "1fd31dbfd9ecc6febc2b90884a8f42fda835f769237baafda8c874ad68d5e446",
+      "source_url": "https://www.diariocolatino.com/pnc-captura-siete-pandilleros-400-porciones-marihuana/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-05-03",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T13:15:15.151595+00:00",
+      "source_checked_at": "2026-12-21T13:15:15.151595+00:00",
+      "evidence": {
+        "content_sha256": "4f0d24226b781d87a0c0aac481b8b0285c2015f2c27dde17ac2f8b221ad148e0"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "San Salvador",
+          "paragraph_id": "p8",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Panchimalco",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "Usulután",
+          "paragraph_id": "p11",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Santa Elena",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
+          }
+        }
+      ]
     },
     {
       "candidate_id": "1fd4a81674ec4008e88bc9bbd45a521c081617d08962463ff4ce86a5aba8a93e",
@@ -4695,6 +4736,83 @@
       }
     },
     {
+      "candidate_id": "7fb38785025165a5fd0410a083be0ff28de453f97c2e750775e2e7e6ceb57a76",
+      "source_url": "https://www.diariocolatino.com/operatividad-policial-deja-decenas-capturas-e-incautacion-droga/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-05-13",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T13:15:20.321276+00:00",
+      "source_checked_at": "2026-12-21T13:15:20.321276+00:00",
+      "evidence": {
+        "content_sha256": "6e4e61831f176a729da6e96f84f6276b22bd2cec4a8d4b08ec678d79625b8e3c"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "San Miguel",
+          "paragraph_id": "p14",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "San Miguel",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=13"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "Sonsonate",
+          "paragraph_id": "p2",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "San Julián",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "Usulután",
+          "paragraph_id": "p10",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Usulután",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
+          }
+        }
+      ]
+    },
+    {
+      "candidate_id": "7fe6d66bf13c5b90dd09c6a0125aa893afe939e17eb2e4f13810182dd74948e4",
+      "source_url": "https://www.diariocolatino.com/pnc-arresta-agresores-sexuales-homicidas-chalatenango/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-05-05",
+      "department": "Chalatenango",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T13:15:17.950711+00:00",
+      "source_checked_at": "2026-12-21T13:15:17.950711+00:00",
+      "evidence": {
+        "paragraph_id": "p4",
+        "content_sha256": "935d6d9af716bebe599df84313ccb3f52bd8d49767e7608f6933491e8f1d842d"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Ignacio",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=8"
+      }
+    },
+    {
       "candidate_id": "806b08abb388f6e89968a5ae05739bb9e9bfe493a6dfbad3753a7076d061e000",
       "source_url": "https://www.diariocolatino.com/aumentan-los-despidos-injustificados-en-la-alcaldia-de-santa-tecla/",
       "publisher": "Diario Co Latino",
@@ -6453,6 +6571,23 @@
       }
     },
     {
+      "candidate_id": "aee62d00a963a606d87469b018a1d12045148f50d9cd613371cea7cfdd8a2c50",
+      "source_url": "https://www.diariocolatino.com/pnc-captura-viente-personas-diversos-delitos-chalatenago/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-04-16",
+      "department": "Chalatenango",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_explicit_department",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T13:15:09.079603+00:00",
+      "source_checked_at": "2026-12-21T13:15:09.079603+00:00",
+      "evidence": {
+        "paragraph_id": "p1",
+        "content_sha256": "e6a8cec14719a03b007488b88923e192669a8cefa58272252472aa7c8e14ed90"
+      }
+    },
+    {
       "candidate_id": "afea85e16a7e323164875cee35208ace61924e553628bcafad70b75409c8fb11",
       "source_url": "https://www.diariocolatino.com/no-podemos-decir-la-mineria-nos-hariamos-dano-mismos-fmln/",
       "publisher": "Diario Co Latino",
@@ -7695,6 +7830,55 @@
       }
     },
     {
+      "candidate_id": "d57e07a8d4015bfc81c7bb0841484564bc592809bf7ea21b522cbca6c57d6588",
+      "source_url": "https://www.diariocolatino.com/operatividad-policial-deja-mas-centenar-capturas-escala-nacional/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-05-26",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T13:15:29.314967+00:00",
+      "source_checked_at": "2026-12-21T13:15:29.314967+00:00",
+      "evidence": {
+        "content_sha256": "33d7dab90f1142a6cc07134450a6a918cccd20d2a3cd1dfe1dbc02d67604d198"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "Ahuachapán",
+          "paragraph_id": "p11",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Tacuba",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+          }
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "San Salvador",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "San Vicente",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "Sonsonate",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "Usulután",
+          "paragraph_id": "p3"
+        }
+      ]
+    },
+    {
       "candidate_id": "d5828f6ec48aa78addbda81cf85ef433453bc3aa5dd7d4d4623d1db2d5f003ed",
       "source_url": "https://www.diariocolatino.com/sindicalistas-denuncian-beneficio-a-activistas-de-arena-dentro-de-alcaldia/",
       "publisher": "Diario Co Latino",
@@ -7958,23 +8142,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
