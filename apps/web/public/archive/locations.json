@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-21T01:17:26.318637+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -269,6 +269,47 @@
         "paragraph_id": "p2",
         "content_sha256": "89970b8de58d98671b75eefabaa80f768b285d2024b28e86daa350d17c45db39"
       }
+    },
+    {
+      "candidate_id": "0686119be0292127ef7921f4b945a475a027e08d2efa2b82c6350dfca08d1848",
+      "source_url": "https://www.diariocolatino.com/capturan-responsable-colocar-artefactos-explosivos/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-03-11",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T01:17:22.577819+00:00",
+      "source_checked_at": "2026-12-21T01:17:22.577819+00:00",
+      "evidence": {
+        "content_sha256": "805f520cef2bc2b705c82e083f0e77743f4481463d44baf19440aa3276ebd9b4"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "La Libertad",
+          "paragraph_id": "p3",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Santa Tecla",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+          }
+        },
+        {
+          "method": "source_municipality_reference",
+          "department": "San Salvador",
+          "paragraph_id": "p10",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "Nejapa",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+          }
+        }
+      ]
     },
     {
       "candidate_id": "0765badb27e6bee642fb05875715efba4475a69188995898e3ef4ad02325b3d6",
@@ -2020,6 +2061,30 @@
       }
     },
     {
+      "candidate_id": "361fa4a62f88e8d96b885139f8b6927e9b9759ac72602d416b5721fca3284be5",
+      "source_url": "https://www.diariocolatino.com/militar-capturado-presunto-vinculo-pandillas-tenia-buena-conducta-munguia-payes/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-02-04",
+      "department": "San Vicente",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T01:16:53.286950+00:00",
+      "source_checked_at": "2026-12-21T01:16:53.286950+00:00",
+      "evidence": {
+        "paragraph_id": "p5",
+        "content_sha256": "7e3d0ac8af49015843b213d05c0e14ba40aec5d4e50a4242b71a9cbe5c084883"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Apastepeque",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
+      }
+    },
+    {
       "candidate_id": "36428f2427627067391b858d7167438623375c4e10672f0b5126104ad1fbf80d",
       "source_url": "https://www.diariocolatino.com/operativo-policial-deja-24-detenidos-en-san-marcos/",
       "publisher": "Diario Co Latino",
@@ -2227,6 +2292,45 @@
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
       }
+    },
+    {
+      "candidate_id": "3f061fb65a68aff8211e8a82ea0c23b722eb2e4191ee1c53cedcf4529e667d65",
+      "source_url": "https://www.diariocolatino.com/pnc-reporta-mas-80-detenciones-delitos-homicidio-extorsion/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-02-28",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T01:17:13.231295+00:00",
+      "source_checked_at": "2026-12-21T01:17:13.231295+00:00",
+      "evidence": {
+        "content_sha256": "56dcbbf7f08b13616f15806434de09bdc613d22943dfe6131dc4817dd48d47c2"
+      },
+      "mentions": [
+        {
+          "method": "source_municipality_reference",
+          "department": "La Paz",
+          "paragraph_id": "p5",
+          "resolution": {
+            "type": "municipality_to_department",
+            "municipality": "San Luis Talpa",
+            "municipality_kind": "district",
+            "reference_version": "sv-decree-762-2023-v1",
+            "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=9"
+          }
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "San Vicente",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "Santa Ana",
+          "paragraph_id": "p3"
+        }
+      ]
     },
     {
       "candidate_id": "3f0b3d956640847220a0ffa18c36f7ef12e972949008220b89fb752789381daf",
@@ -2724,6 +2828,23 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=8"
+      }
+    },
+    {
+      "candidate_id": "4d03732a7b049252dcf35aadebcec535c443fff5e567557d559e15e891dede77",
+      "source_url": "https://www.diariocolatino.com/mined-podria-iniciar-acciones-legales-sindicalistas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-02-04",
+      "department": "La Paz",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_explicit_department",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T01:16:54.552783+00:00",
+      "source_checked_at": "2026-12-21T01:16:54.552783+00:00",
+      "evidence": {
+        "paragraph_id": "p9",
+        "content_sha256": "01626a32b8d99c6c158aba78f5fa3bd4a827e4de542eedfea9541a78e5b99e76"
       }
     },
     {
@@ -3571,6 +3692,23 @@
           }
         }
       ]
+    },
+    {
+      "candidate_id": "622af0ac06e7da01b2dd11e52967d07efbe4ad4edeaac42ea5e0323dc286b88a",
+      "source_url": "https://www.diariocolatino.com/logrado-disminuir-22-homicidios-diarios-8-5-presidente-sanchez-ceren/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-03-13",
+      "department": "Cuscatlán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_explicit_department",
+      "rule_version": 2,
+      "extracted_at": "2026-12-21T01:17:25.439353+00:00",
+      "source_checked_at": "2026-12-21T01:17:25.439353+00:00",
+      "evidence": {
+        "paragraph_id": "p11",
+        "content_sha256": "4af295add2c16b3c8f3f42b9b40b5ae458b2fafd0f21369c12567e5090c3766f"
+      }
     },
     {
       "candidate_id": "6382fe584bd45c4718e461b68ac923cef6af6fe7c7a6029b61afb329450ace60",
@@ -7958,23 +8096,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
