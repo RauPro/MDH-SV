@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-22T13:17:17.194906+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -392,6 +392,30 @@
       "evidence": {
         "paragraph_id": "p7",
         "content_sha256": "b80cd0e85856a766984a70c741e93e42eede82cb7da48f24d29f72a43c6e66cd"
+      }
+    },
+    {
+      "candidate_id": "0a5b6dddd383f917f41bf9e001db9d8d762fdb3460888cf90d4035723c3f1f76",
+      "source_url": "https://www.diariocolatino.com/repunte-de-homicidios-reporta-la-fiscalia/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-15",
+      "department": "La Libertad",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-22T13:17:03.281929+00:00",
+      "source_checked_at": "2026-12-22T13:17:03.281929+00:00",
+      "evidence": {
+        "paragraph_id": "p13",
+        "content_sha256": "a2257e3e839bbb86d54f0fc5961277c859343e3e4f2b1d0b97bbd4baad49f56d"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Nuevo Cuscatlán",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
       }
     },
     {
@@ -1090,6 +1114,30 @@
       }
     },
     {
+      "candidate_id": "21168c17a21948ac2992576b205c67b68e25c6a85addaf62a97eed70c9b307b9",
+      "source_url": "https://www.diariocolatino.com/defensoria-del-consumidor-acerca-mas-la-atencion-a-la-poblacion/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-09",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-22T13:16:55.064228+00:00",
+      "source_checked_at": "2026-12-22T13:16:55.064228+00:00",
+      "evidence": {
+        "paragraph_id": "p4",
+        "content_sha256": "905879157ab2e5dd8a0cfb664dcf567b229f67ebcba043c5870c8197778efee2"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Mejicanos",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "227911f06eb5ae55ba6e68087c134d1b954f94090944eb5d89fb6464c8d1d7b6",
       "source_url": "https://www.diariocolatino.com/director-de-la-pnc-dice-que-junio-cierra-con-mas-350-homicidios/",
       "publisher": "Diario Co Latino",
@@ -1134,6 +1182,29 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
+      }
+    },
+    {
+      "candidate_id": "23a8dfd93193090872341095088c9ad3dbfa7cc1759506e19e0f2f8bab16bb34",
+      "source_url": "https://www.diariocolatino.com/pnc-reporta-significativa-disminucion-de-homicidios/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-06-19",
+      "department": "Cabañas",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-15T19:13:14.332677-06:00",
+      "source_checked_at": "2026-12-22T13:16:39.096290+00:00",
+      "evidence": {
+        "paragraph_id": "p4",
+        "content_sha256": "3ed0e7821584c88cc5e73c804157b1301df05a5357d9ca29566af1f8d31722ae"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Ilobasco",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=9"
       }
     },
     {
@@ -3126,6 +3197,29 @@
       ]
     },
     {
+      "candidate_id": "58c7d7a3bf9357caf08ecfe4a189a945c8d543a0130e01e70f7e832efbc762a9",
+      "source_url": "https://www.diariocolatino.com/fmln-condena-asesinato-de-integrante-del-concejo-municipal-de-apopa/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-01",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-16T19:13:24.439790-06:00",
+      "source_checked_at": "2026-12-22T13:16:47.845038+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "77423b4c49c4177275b5957dae3245da1c0298c9dffff1a3340325b57e120c86"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Apopa",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "58e23c9439dfadd22d0e09ae8239d835d5376f20f9be0ec7b49604cb3be251e5",
       "source_url": "https://historico.elsalvador.com/historico/440069/defensor-senor-testigo-en-cuantos-homicidios-ha-participado-usted.html",
       "publisher": "El Diario de Hoy (archivo)",
@@ -4419,6 +4513,29 @@
       ]
     },
     {
+      "candidate_id": "76751fd10e8792c6c5213733a1d92913b2144d540a0671cf880f75b166ad38d7",
+      "source_url": "https://www.diariocolatino.com/defensores-del-derecho-al-agua-en-tacuba-capturados-de-forma-arbitraria/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-26",
+      "department": "Ahuachapán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-18T19:13:44.643178-06:00",
+      "source_checked_at": "2026-12-22T13:17:05.531264+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "c7c13c4cf6f1a5695fdcbb1d78f98be04da49d6b96b5c29884b81e69434ddf8d"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tacuba",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "76e446535c4ff97b75a211b29cd40c0afc2abd29e0c88e15960d3ae288ebd0bf",
       "source_url": "https://historico.elsalvador.com/historico/439286/defensores-intentan-anular-a-testigo-en-caso-grupo-de-exterminio.html",
       "publisher": "El Diario de Hoy (archivo)",
@@ -4779,6 +4896,29 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+      }
+    },
+    {
+      "candidate_id": "80ffc9c2b1d0bd51da21f1ddaee5293404f4dce29c75551adc124e0afaca112f",
+      "source_url": "https://historico.elsalvador.com/historico/196805/condenan-a-ocho-pandilleros-a-20-anos-de-carcel-por-homicidio.html",
+      "publisher": "El Diario de Hoy (archivo)",
+      "published_date": "2016-07-01",
+      "department": "Ahuachapán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-16T19:13:38.791210-06:00",
+      "source_checked_at": "2026-12-22T13:16:48.208544+00:00",
+      "evidence": {
+        "paragraph_id": "p3",
+        "content_sha256": "ddf0dbfa0f0226530f3701b8b76392d923d8d5cf191bc4496a4f4e4f0d305492"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tacuba",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
       }
     },
     {
@@ -6092,6 +6232,29 @@
       "evidence": {
         "paragraph_id": "p9",
         "content_sha256": "0d99ac46c90be23d71c6a7c261833911493de787697d25ce35903bf836695395"
+      }
+    },
+    {
+      "candidate_id": "a0127f15688961d224f3963c3bb95a30dc6d72633cdbb032ea19a2e25437d4bf",
+      "source_url": "https://www.revistafactum.com/autorregulacion-la-deuda-del-periodismo-salvadoreno/",
+      "publisher": "Revista Factum",
+      "published_date": "2016-07-31",
+      "department": "Ahuachapán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-19T07:13:49.645042-06:00",
+      "source_checked_at": "2026-12-22T13:17:15.377265+00:00",
+      "evidence": {
+        "paragraph_id": "p21",
+        "content_sha256": "328d5528fecf68b5fb48eec078087370d31189b6965e346930a26bb68e028290"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tacuba",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
       }
     },
     {
@@ -7719,6 +7882,30 @@
       }
     },
     {
+      "candidate_id": "d7e4d893d6cf106f086ed105b3669c4e62506a2b97350ed3da15515eb555c1ee",
+      "source_url": "https://www.diariocolatino.com/fes-arresto-a-sujeto-con-orden-de-captura-en-una-caleta/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-08",
+      "department": "La Paz",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-22T13:16:54.648942+00:00",
+      "source_checked_at": "2026-12-22T13:16:54.648942+00:00",
+      "evidence": {
+        "paragraph_id": "p3",
+        "content_sha256": "34703891e07191ec7b635a69525ffe39503f74196919fc490c5842c35bc19712"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Zacatecoluca",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=10"
+      }
+    },
+    {
       "candidate_id": "d813189b5f547a7b28a144a4264262b8facc85d28dcb853d80135073adc6806f",
       "source_url": "https://www.diariocolatino.com/san-jose-las-flores-dijo-no-a-la-mineria-metalica-en-su-territorio/",
       "publisher": "Diario Co Latino",
@@ -7889,6 +8076,30 @@
       }
     },
     {
+      "candidate_id": "dc23a2926f4f122a38539cb84e0fe5e82b323087b315a26996f41784a0b35da1",
+      "source_url": "https://www.diariocolatino.com/descartan-que-asesinato-de-consul-honorario-de-rumania-fuera-perpetrado-por-pandillas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-11",
+      "department": "San Vicente",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-22T13:17:01.271178+00:00",
+      "source_checked_at": "2026-12-22T13:17:01.271178+00:00",
+      "evidence": {
+        "paragraph_id": "p10",
+        "content_sha256": "c66e108d40cfd1e0908247e3e78fcfd09d358edc430ced72343aab4a9dfa237a"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Tepetitán",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
+      }
+    },
+    {
       "candidate_id": "dc6431115e5ca8c23ef0020a6b0eb83b0ee178ab15344ff478fb5496de1df010",
       "source_url": "https://www.diariocolatino.com/alto-comisionado-de-la-onu-pide-revisar-casos-de-159-mujeres-detenidas-por-abortos/",
       "publisher": "Diario Co Latino",
@@ -7958,23 +8169,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
@@ -8169,6 +8363,29 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
+      }
+    },
+    {
+      "candidate_id": "ea07ef79d9891b96a20416a43e55a4bbe1f5b83c5dcf35d0c8d1cefc044728bf",
+      "source_url": "https://www.diariocolatino.com/asociaciones-sindicales-realizan-protesta-frente-a-la-ues/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-07-26",
+      "department": "Santa Ana",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-12-18T19:13:58.637093-06:00",
+      "source_checked_at": "2026-12-22T13:17:05.939344+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "819973e81350e860a329b1b5a835f8c7cf8cf2694f5e279d3dba3c5016430832"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santa Ana",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
       }
     },
     {
