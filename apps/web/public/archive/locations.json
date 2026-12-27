@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-27T01:19:10.767772+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -2704,6 +2704,22 @@
       }
     },
     {
+      "candidate_id": "4bc6f3c1f85199c3329ee21a9a41543ac2bb94f2c346909b75c57f75e71ccc72",
+      "source_url": "https://www.diariocolatino.com/presidente-de-asaldig-es-asesinado-por-presuntos-pandilleros/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-10-15",
+      "department": "Morazán",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_explicit_department",
+      "extracted_at": "2026-11-19T19:14:06.457039-06:00",
+      "source_checked_at": "2026-12-27T01:19:05.942935+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "1a6283d1d8d1bd4522775ec58be2ce6984b9df3893c25666f6ac6eb77ceb2720"
+      }
+    },
+    {
       "candidate_id": "4c784312cd702db80fa98d3c0c8584445654b6b903dfd8590339e879cd5072dd",
       "source_url": "https://gatoencerrado.news/2014/09/21/los-pueblos-que-dijeron-no-a-la-mineria-en-el-salvador/",
       "publisher": "GatoEncerrado",
@@ -4967,6 +4983,29 @@
       }
     },
     {
+      "candidate_id": "8610fc3b6657f7bf6ce39e17a95fd85a2546e45eb18095dc0159a5c3c9facb47",
+      "source_url": "https://www.diariocolatino.com/la-union-entre-actores-sociales-contribuye-al-cumplimiento-del-derecho-al-agua/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-10-15",
+      "department": "Usulután",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-19T19:14:20.819008-06:00",
+      "source_checked_at": "2026-12-27T01:19:06.263683+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "0e8056d310de3cb2b9919ae440c2fcd0b6931637102718b25edda9fde1c02f4d"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Concepción Batres",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=11"
+      }
+    },
+    {
       "candidate_id": "862f3a60176f5bde47800a07bad63e4c870811af40cfb789e4c702ea239b5d3f",
       "source_url": "https://www.diariocolatino.com/reduce-homicidios-en-sectores-priorizados-en-plan-el-salvador-seguro/",
       "publisher": "Diario Co Latino",
@@ -5304,6 +5343,29 @@
           }
         }
       ]
+    },
+    {
+      "candidate_id": "8fc9cc83ca3694b84e7fac78cd1e22e06fd9bae7eb3d7cf3d1c68112f7079929",
+      "source_url": "https://www.diariocolatino.com/agente-de-la-pnc-es-enviado-a-prision-por-trafico-de-drogas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-10-08",
+      "department": "La Libertad",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-19T07:16:29.293282-06:00",
+      "source_checked_at": "2026-12-27T01:19:02.067151+00:00",
+      "evidence": {
+        "paragraph_id": "p3",
+        "content_sha256": "b1ff5d1d954e75ba99a61041570895b5af25277a9fde1d62d4498981e3d9a983"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Antiguo Cuscatlán",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+      }
     },
     {
       "candidate_id": "9198836bdc5e32bb3ad3e4f75b2dd3047ee03513c279ce7ef791d7dac55b5673",
@@ -6518,6 +6580,29 @@
       "evidence": {
         "paragraph_id": "p5",
         "content_sha256": "727f597c76af138af1da9fd5df5c554a4a05a5aa3f001dc64d436df3110c7251"
+      }
+    },
+    {
+      "candidate_id": "b2464ef92cabcf9f6c9aedea5b18490d0f5995d0294cea2d08243511307a43fc",
+      "source_url": "https://www.diariocolatino.com/arcatao-prepara-consulta-popular-contra-la-mineria-metalica/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2015-09-22",
+      "department": "Chalatenango",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_municipality_reference",
+      "extracted_at": "2026-11-18T07:14:53.931820-06:00",
+      "source_checked_at": "2026-12-27T01:18:54.760721+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "11abc83bd88949d0faefabd020fbb0bc6b7f4a23c4fa65f226607d12a0be8cfe"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Arcatao",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=8"
       }
     },
     {
@@ -7958,23 +8043,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
