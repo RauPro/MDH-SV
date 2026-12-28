@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-28T13:16:35.979431+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -2020,6 +2020,30 @@
       }
     },
     {
+      "candidate_id": "361fa4a62f88e8d96b885139f8b6927e9b9759ac72602d416b5721fca3284be5",
+      "source_url": "https://www.diariocolatino.com/militar-capturado-presunto-vinculo-pandillas-tenia-buena-conducta-munguia-payes/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-02-04",
+      "department": "San Vicente",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-28T13:16:29.723519+00:00",
+      "source_checked_at": "2026-12-28T13:16:29.723519+00:00",
+      "evidence": {
+        "paragraph_id": "p5",
+        "content_sha256": "7e3d0ac8af49015843b213d05c0e14ba40aec5d4e50a4242b71a9cbe5c084883"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Apastepeque",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
+      }
+    },
+    {
       "candidate_id": "36428f2427627067391b858d7167438623375c4e10672f0b5126104ad1fbf80d",
       "source_url": "https://www.diariocolatino.com/operativo-policial-deja-24-detenidos-en-san-marcos/",
       "publisher": "Diario Co Latino",
@@ -2724,6 +2748,23 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=8"
+      }
+    },
+    {
+      "candidate_id": "4d03732a7b049252dcf35aadebcec535c443fff5e567557d559e15e891dede77",
+      "source_url": "https://www.diariocolatino.com/mined-podria-iniciar-acciones-legales-sindicalistas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-02-04",
+      "department": "La Paz",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_explicit_department",
+      "rule_version": 2,
+      "extracted_at": "2026-12-28T13:16:30.113146+00:00",
+      "source_checked_at": "2026-12-28T13:16:30.113146+00:00",
+      "evidence": {
+        "paragraph_id": "p9",
+        "content_sha256": "01626a32b8d99c6c158aba78f5fa3bd4a827e4de542eedfea9541a78e5b99e76"
       }
     },
     {
@@ -5475,6 +5516,30 @@
       }
     },
     {
+      "candidate_id": "938eccb15b2d8ab7af9dc591b96de9a32b4f8018b0d556c4bd1425e57345dd3f",
+      "source_url": "https://www.diariocolatino.com/fuerza-especializada-captura-dos-pandilleros-asesinato-agente-policial/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2016-12-28",
+      "department": "La Libertad",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-28T13:15:58.236743+00:00",
+      "source_checked_at": "2026-12-28T13:15:58.236743+00:00",
+      "evidence": {
+        "paragraph_id": "p7",
+        "content_sha256": "c237d7e97dcbf5d3f8150049b9b7eba3e34301c59132978dc08b30bc09e6ea52"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Antiguo Cuscatlán",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
+      }
+    },
+    {
       "candidate_id": "93e439fc6fa5bc38f4afc9df219ef91e5398c1868ca19a31b7eb1e37b792c2ee",
       "source_url": "https://www.diariocolatino.com/interponen-habeas-corpus-riesgo-vida-fidel-zavala/",
       "publisher": "Diario Co Latino",
@@ -7958,23 +8023,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
