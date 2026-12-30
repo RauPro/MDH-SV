@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2026-12-30T13:14:37.181434+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -610,6 +610,30 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
+      "candidate_id": "108cf90a593b7585ffa1537fea0b0a55a28a42375ad3603e3f46277821bea413",
+      "source_url": "https://www.diariocolatino.com/sto-captura-palabrero-santa-ana/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-11-26",
+      "department": "Santa Ana",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-30T13:14:11.320365+00:00",
+      "source_checked_at": "2026-12-30T13:14:11.320365+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "fc28262cfba36a1d9da8c9891926f9942c8c13b7f65957022e0023aea4f63ada"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santa Ana",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
       }
     },
     {
@@ -4583,6 +4607,30 @@
       }
     },
     {
+      "candidate_id": "7a39750f99b0a5c0ab1e3f324b87fe0c8825e929c6c3f065f7fafa21c332281d",
+      "source_url": "https://www.diariocolatino.com/capturan-cuatro-sujetos-homicidio-agravado/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-12-19",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-30T13:14:35.543281+00:00",
+      "source_checked_at": "2026-12-30T13:14:35.543281+00:00",
+      "evidence": {
+        "paragraph_id": "p9",
+        "content_sha256": "1fee6ba8feb67194566c508ea99acab706bbc864c046905f663a8d3fd32154ba"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Ayutuxtepeque",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "7b05fef65d6304278004f576800a31fa766c05dd62e243df7705a9cbfd199ac1",
       "source_url": "https://www.diariocolatino.com/municipio-de-san-jose-las-flores-realizara-consulta-popular-por-mineria/",
       "publisher": "Diario Co Latino",
@@ -5918,6 +5966,53 @@
             "reference_version": "sv-decree-762-2023-v1",
             "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
           }
+        }
+      ]
+    },
+    {
+      "candidate_id": "9ca105ea099babd1e0fd535d9cc24e9292891f99ef73b5bc7cb765cd2a621e48",
+      "source_url": "https://www.diariocolatino.com/capturan-red-delictiva-vinculada-falsificacion-documentos/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-12-19",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_administrative_mentions",
+      "rule_version": 2,
+      "extracted_at": "2026-12-30T13:14:35.867819+00:00",
+      "source_checked_at": "2026-12-30T13:14:35.867819+00:00",
+      "evidence": {
+        "content_sha256": "4158f36c456ffcd36ea65f9754aa82c1d4d5e4d8aca8c1ec85376df4d4f01700"
+      },
+      "mentions": [
+        {
+          "method": "source_explicit_department",
+          "department": "La Libertad",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "La Paz",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "San Salvador",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "San Vicente",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "Santa Ana",
+          "paragraph_id": "p3"
+        },
+        {
+          "method": "source_explicit_department",
+          "department": "Sonsonate",
+          "paragraph_id": "p3"
         }
       ]
     },
@@ -7294,6 +7389,30 @@
       ]
     },
     {
+      "candidate_id": "c67fbaf6c29e9f9811b6956b03c4f0c97521a6142c46fb479af5f968ca7481f4",
+      "source_url": "https://www.diariocolatino.com/capturan-2-exsoldados-vinculados-pandillas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-12-05",
+      "department": "San Vicente",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-30T13:14:16.250209+00:00",
+      "source_checked_at": "2026-12-30T13:14:16.250209+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "26536627c516a234a7924a54e243fe07a44e7638a7958553304904be6994bb34"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Guadalupe",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
+      }
+    },
+    {
       "candidate_id": "c737d41a03273931ce05e46732e0eae3f983bc5f822780ea4288b56c8c6227e8",
       "source_url": "https://www.diariocolatino.com/ministra-exige-investigacion-por-contaminacion-ambiental-en-loma-del-gallo/",
       "publisher": "Diario Co Latino",
@@ -7937,6 +8056,30 @@
       }
     },
     {
+      "candidate_id": "ddc221dbc9e42c326396c7b33856c0ee5118a67ebd4e8d3c4ceeab1b3c4f432c",
+      "source_url": "https://gatoencerrado.news/2017/12/10/repunte-de-homicidios-en-tiempos-de-tanquetas/",
+      "publisher": "GatoEncerrado",
+      "published_date": "2017-12-10",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-30T13:14:26.950631+00:00",
+      "source_checked_at": "2026-12-30T13:14:26.950631+00:00",
+      "evidence": {
+        "paragraph_id": "p13",
+        "content_sha256": "d73829042525b7c4c5c3bb11297ed6beec83081b87d9520c0fd6df432af3fc6e"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "San Salvador",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
       "candidate_id": "df36edd9401e8b7eda1ea973d620f7cfffd45b4e72b81fc41836345deef3d0a8",
       "source_url": "https://historico.elsalvador.com/historico/446545/san-juan-opico-despide-al-agente-asesinado-por-pandilla.html",
       "publisher": "El Diario de Hoy (archivo)",
@@ -7958,23 +8101,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
@@ -8217,6 +8343,30 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
+      "candidate_id": "ed3ca568f461cee8f2386f37efa22f3fa2d8b578bf16d984fd2f980ad3d24430",
+      "source_url": "https://www.diariocolatino.com/fes-captura-pandillero-portaba-escopeta-artesanal/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2017-11-23",
+      "department": "Santa Ana",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2026-12-30T13:14:08.008389+00:00",
+      "source_checked_at": "2026-12-30T13:14:08.008389+00:00",
+      "evidence": {
+        "paragraph_id": "p2",
+        "content_sha256": "892c6c82ea362e0be6f8fda7aa108ba142ac854fa6e9480885716c1eedaa8245"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Chalchuapa",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
       }
     },
     {
