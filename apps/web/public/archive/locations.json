@@ -1,6 +1,6 @@
 {
   "schema_version": 5,
-  "generated_at": "2026-11-12T13:16:08.291002+00:00",
+  "generated_at": "2027-01-01T13:17:26.574107+00:00",
   "locations": [
     {
       "candidate_id": "00d8e0e2484955bfef163561c78041cfce0503c121404c33a447095e413c2a3b",
@@ -2450,6 +2450,30 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=6"
+      }
+    },
+    {
+      "candidate_id": "45bff34b3edafe0b90be89c71599bc78cd9852c9db2216624e403a90a2390921",
+      "source_url": "https://www.diariocolatino.com/condena-de-fidel-zavala-busca-silenciar-denuncias-sobre-asesinatos-torturas-en-carceles-salvadorenas/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2026-11-12",
+      "department": "Santa Ana",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "source_municipality_reference",
+      "rule_version": 2,
+      "extracted_at": "2027-01-01T13:17:19.478033+00:00",
+      "source_checked_at": "2027-01-01T13:17:19.478033+00:00",
+      "evidence": {
+        "paragraph_id": "p13",
+        "content_sha256": "a7557f7be5bf69a3ec6f7e3723072dd710d0e53e4edd4cbfc7015cc00a60879d"
+      },
+      "resolution": {
+        "type": "municipality_to_department",
+        "municipality": "Santa Ana",
+        "municipality_kind": "district",
+        "reference_version": "sv-decree-762-2023-v1",
+        "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=12"
       }
     },
     {
@@ -5812,6 +5836,22 @@
       }
     },
     {
+      "candidate_id": "99474893028355b94d33e4840f0df91e7e49b75c291aa353d82409a7d7fea356",
+      "source_url": "https://www.diariocolatino.com/veteranos-del-fmln-y-organizaciones-sociales-protestan-en-el-penal-la-occidental-y-exigen-la-liberacion-de-detenidos-politicos/",
+      "publisher": "Diario Co Latino",
+      "published_date": "2026-11-10",
+      "department": "San Salvador",
+      "review_status": "automated_unreviewed",
+      "human_reviewed": false,
+      "method": "gemini_explicit_department",
+      "extracted_at": "2026-11-25T19:14:52.346407-06:00",
+      "source_checked_at": "2027-01-01T13:17:14.969501+00:00",
+      "evidence": {
+        "paragraph_id": "p3",
+        "content_sha256": "7e68170547377bf8fb4be54563d64436c8695e27f86ffabaee36350918b9cc48"
+      }
+    },
+    {
       "candidate_id": "99867557b3de1a1df890e9c8024c37c387d7ebbd22a8058d5838ed7cb3db26ea",
       "source_url": "https://gatoencerrado.news/2018/04/28/paren-de-matarnos-exigen-periodistas-salvadorenas/",
       "publisher": "GatoEncerrado",
@@ -7958,23 +7998,6 @@
         "municipality_kind": "district",
         "reference_version": "sv-decree-762-2023-v1",
         "source_url": "https://cuscatlansur.gob.sv/wp-content/uploads/2024/08/LEY-ESPECIAL-PARA-LA-REESTRUCTURACION-MUNICIPAL.pdf#page=7"
-      }
-    },
-    {
-      "candidate_id": "df9fbf5c0b19a511131f8675ffcbd5b2330950c37e2d712cbba437089114520c",
-      "source_url": "https://www.diariocolatino.com/asesinato-en-honduras-expone-riesgo-de-defender-el-ambiente-en-centroamerica/",
-      "publisher": "Diario Co Latino",
-      "published_date": "2016-03-10",
-      "department": "Cabañas",
-      "review_status": "automated_unreviewed",
-      "human_reviewed": false,
-      "method": "source_explicit_department",
-      "rule_version": 2,
-      "extracted_at": "2026-10-13T20:21:25.554620+00:00",
-      "source_checked_at": "2026-10-13T20:21:25.554620+00:00",
-      "evidence": {
-        "paragraph_id": "p12",
-        "content_sha256": "3c01c33fdd7f64071f493241f21cb8955429ae7df0d1e2d74b03a198e5e4b1dc"
       }
     },
     {
